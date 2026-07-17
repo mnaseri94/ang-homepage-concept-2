@@ -57,8 +57,8 @@ export default function NewsletterBand() {
       </div>
       {submitted && (
         <p role="status" className="max-w-content mx-auto px-6 md:px-10 pb-8 text-sm text-petrol">
-          Thanks — you're on the list. (Demo form — not yet connected to a
-          live mailing service.)
+          Thanks — you&rsquo;re on the list. (Demo form — not yet connected
+          to a live mailing service.)
         </p>
       )}
     </section>
